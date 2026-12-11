@@ -3,6 +3,7 @@
 [![Data collection](https://github.com/dhananjaya-hbc/lanka-data-tracker/actions/workflows/daily-collect.yml/badge.svg)](https://github.com/dhananjaya-hbc/lanka-data-tracker/actions/workflows/daily-collect.yml)
 [![Tests](https://github.com/dhananjaya-hbc/lanka-data-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/dhananjaya-hbc/lanka-data-tracker/actions/workflows/tests.yml)
 [![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=sri-lanka-dengue)
 
 An open, self-updating dataset of Sri Lankan data. A GitHub Actions workflow fetches
 the latest values from free public APIs every morning (daily sources) and every 6 hours
