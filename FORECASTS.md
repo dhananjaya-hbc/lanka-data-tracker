@@ -1,21 +1,21 @@
 # Forecasts
 
-Models retrained 2026-12-06 17:56 (Sri Lanka time) by the weekly forecast workflow. Forecasts are in [`data/forecasts_weather.csv`](data/forecasts_weather.csv) and [`data/forecasts_dengue.csv`](data/forecasts_dengue.csv).
+Models retrained 2026-12-13 23:47 (Sri Lanka time) by the weekly forecast workflow. Forecasts are in [`data/forecasts_weather.csv`](data/forecasts_weather.csv) and [`data/forecasts_dengue.csv`](data/forecasts_dengue.csv).
 
 Each model is scored on recent data it was **not** trained on and compared with two baselines: *persistence* (tomorrow = today) and *climatology* (the usual value for that city and month). **Skill** is the error reduction against the better baseline; negative skill means the model is worse than the baseline.
 
 ## Weather (26 cities)
 
-Trained on 65,806 city-days (2020-01-01 to 2026-12-05); tested on 2025-12-06 to 2026-12-05.
+Trained on 65,988 city-days (2020-01-01 to 2026-12-12); tested on 2025-12-13 to 2026-12-12.
 
 | Target | Days ahead | Model MAE | Persistence MAE | Climatology MAE | Skill |
 |---|---:|---:|---:|---:|---:|
-| Max temperature (°C) | 1 | 0.82 | 0.92 | 1.35 | +10% |
-| Max temperature (°C) | 2 | 0.96 | 1.09 | 1.35 | +12% |
-| Min temperature (°C) | 1 | 0.54 | 0.60 | 0.82 | +10% |
-| Min temperature (°C) | 2 | 0.64 | 0.75 | 0.82 | +15% |
-| Rainfall (mm) | 1 | 4.36 | 4.88 | 5.22 | +11% |
-| Rainfall (mm) | 2 | 4.95 | 5.98 | 5.23 | +5% |
+| Max temperature (°C) | 1 | 0.83 | 0.92 | 1.36 | +10% |
+| Max temperature (°C) | 2 | 0.97 | 1.10 | 1.36 | +12% |
+| Min temperature (°C) | 1 | 0.54 | 0.60 | 0.84 | +10% |
+| Min temperature (°C) | 2 | 0.65 | 0.75 | 0.84 | +14% |
+| Rainfall (mm) | 1 | 4.44 | 4.91 | 5.32 | +10% |
+| Rainfall (mm) | 2 | 5.01 | 6.08 | 5.32 | +6% |
 
 ## Dengue (26 districts, next week's cases)
 
@@ -29,11 +29,11 @@ Trained on 1,196 district-weeks (46 weeks); tested on 2026-W41, 2026-W42, 2026-W
 
 | Target | Days ahead | Forecasts | MAE |
 |---|---:|---:|---:|
-| Max temperature (°C) | 1 | 778 | 0.93 |
-| Min temperature (°C) | 1 | 778 | 0.50 |
-| Rainfall (mm) | 1 | 778 | 7.24 |
-| Max temperature (°C) | 2 | 778 | 1.06 |
-| Min temperature (°C) | 2 | 778 | 0.57 |
-| Rainfall (mm) | 2 | 778 | 9.45 |
+| Max temperature (°C) | 1 | 778 | 1.01 |
+| Min temperature (°C) | 1 | 778 | 0.52 |
+| Rainfall (mm) | 1 | 778 | 7.82 |
+| Max temperature (°C) | 2 | 778 | 1.20 |
+| Min temperature (°C) | 2 | 778 | 0.62 |
+| Rainfall (mm) | 2 | 778 | 10.45 |
 
 MAE = mean absolute error, in the target's units (°C, mm, cases).
