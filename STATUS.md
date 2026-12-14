@@ -8,9 +8,9 @@ Updated automatically by the data workflow after validation.
 | `solar.csv` | 65,988 | 2026-12-12 | daily | ✅ OK |
 | `exchange_rates.csv` | 536 | 2026-12-13 | daily | ✅ OK |
 | `river_discharge.csv` | 20,304 | 2026-12-12 | daily | ✅ OK |
-| `weather_snapshots.csv` | 6,975 | 2026-12-13T20:15 | every 6 h | ✅ OK |
-| `air_quality.csv` | 6,975 | 2026-12-13T19:30 | every 6 h | ✅ OK |
-| `marine.csv` | 1,904 | 2026-12-13T20:15 | every 6 h | ✅ OK |
+| `weather_snapshots.csv` | 7,001 | 2026-12-14T06:45 | every 6 h | ✅ OK |
+| `air_quality.csv` | 7,001 | 2026-12-14T06:30 | every 6 h | ✅ OK |
+| `marine.csv` | 1,911 | 2026-12-14T06:45 | every 6 h | ✅ OK |
 | `earthquakes.csv` | 1 | 2026-11-04T20:06:06Z | when events occur | ✅ OK |
 | `dengue.csv` | 1,222 | 2026-11-22 | weekly | ✅ OK |
 | `fuel_prices.csv` | 1,559 | 2026-10-01 | on price changes | ✅ OK |
