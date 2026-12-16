@@ -15,7 +15,7 @@ from common import SL_TZ, append_rows, fetch_json, log
 
 REGION = {"minlatitude": -2, "maxlatitude": 14, "minlongitude": 72, "maxlongitude": 90}
 MIN_MAGNITUDE = 3.0
-LOOKBACK_DAYS = 7
+LOOKBACK_DAYS = 14
 COLOMBO = (6.9271, 79.8612)
 
 FIELDNAMES = ["id", "time_utc", "time_local", "magnitude", "mag_type", "depth_km",
