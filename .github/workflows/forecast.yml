@@ -6,7 +6,7 @@ on:
     workflows: ["Data collection"]
     types: [completed]
   schedule:
-    - cron: "30 3 * * 0" # weekly retrain: Sunday 09:00 Sri Lanka time
+    - cron: "30 6 * * 6" # weekly retrain: Saturday 12:00 Sri Lanka time
   workflow_dispatch:
     inputs:
       retrain:
