@@ -1,11 +1,11 @@
-"""Snapshot current weather conditions for Sri Lankan cities from Open-Meteo.
+"""Collect 6-hourly weather conditions for Sri Lankan cities from Open-Meteo.
 
-Runs every 6 hours. Writes to data/weather_snapshots.csv, one row per (time, city).
+Keeps one reading every 6 hours. Writes to data/weather_snapshots.csv, one row per (time, city).
 """
 
 import sys
 
-from common import CITIES, collect_current
+from common import CITIES, collect_snapshots
 
 VARIABLES = {
     "temperature_2m": "temp_c",
@@ -19,7 +19,7 @@ VARIABLES = {
 }
 
 if __name__ == "__main__":
-    sys.exit(collect_current(
+    sys.exit(collect_snapshots(
         "Weather snapshots", "weather_snapshots.csv",
         "https://api.open-meteo.com/v1/forecast", CITIES, VARIABLES,
     ))
