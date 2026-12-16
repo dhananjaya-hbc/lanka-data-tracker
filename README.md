@@ -5,8 +5,7 @@
 [![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app)
 
 An open, self-updating dataset of Sri Lankan data. A GitHub Actions workflow fetches
-the latest values from free public APIs every morning (daily sources) and every 6 hours
-(snapshots), and appends them to CSV files in [`data/`](data/).
+the past week's values from free public APIs every Saturday, and appends them to CSV files in [`data/`](data/).
 Nobody has to do anything by hand.
 
 **Live dashboard:** [lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app)
@@ -80,8 +79,9 @@ match the `district` column in `dengue.csv`, so the datasets join directly.
 
 **weather_snapshots.csv / air_quality.csv / marine.csv**: `time, city|location, latitude, longitude, ...`
 
-- `time` is the Sri Lanka local time of the observation as reported by the API
-  (15-minute resolution for weather and marine, hourly for air quality).
+- `time` is Sri Lanka local time. New rows are hourly values at 03:00, 09:00,
+  15:00 and 21:00 (precipitation covers the preceding hour); older rows are the
+  readings taken when each run happened.
 - Air quality values are modelled (CAMS), not station measurements.
 
 **earthquakes.csv**: `id, time_utc, time_local, magnitude, mag_type, depth_km, latitude, longitude, distance_to_colombo_km, place, url`
@@ -158,19 +158,20 @@ df = pd.read_csv(url, parse_dates=["date"])
 ## How the automation works
 
 ```
-07:00 Sri Lanka (01:30 UTC), daily
+Saturday 07:00 Sri Lanka (01:30 UTC), weekly
     ├─ weather.py, exchange_rates.py, river_discharge.py, solar.py,
-    │  fuel_prices.py, world_bank.py, dengue.py, tourism.py, earthquakes.py
-    └─ validate ─► save to data/
-
-03:00, 09:00, 15:00, 21:00 Sri Lanka, every 6 hours
-    ├─ weather_snapshots.py, air_quality.py, marine.py, cbsl_rates.py,
+    │  fuel_prices.py, world_bank.py, dengue.py, tourism.py,
+    │  weather_snapshots.py, air_quality.py, marine.py, cbsl_rates.py,
     │  cse_market.py, earthquakes.py
     └─ validate ─► save to data/
 ```
 
+- **Whole week:** weather, river, solar, earthquake, snapshot, air quality and
+  marine collectors look back 14 days. Exchange rates and CSE market data only
+  offer the latest value, so they get one row a week; CBSL rates are not recorded
+  on weekends.
 - **Standard library only:** no `pip install`, so a run takes seconds.
-- **Retries:** every HTTP request is retried 3 times with exponential backoff.
+- **Retries:** every HTTP request is retried 4 times with exponential backoff.
 - **No duplicates:** every file is deduplicated on its key (see the table above),
   so re-running the workflow is always safe. Sources that revise figures
   (World Bank, CBSL, CSE) update the existing row instead of adding a new one.
@@ -206,7 +207,7 @@ data collection run and does work only when there is new data:
   temperature and rainfall 1 and 2 days ahead from the previous 7 days and the season.
 - **Dengue:** predicts next week's cases per district from the last 4 weeks of cases
   and the last 6 weeks of rainfall, as a week-on-week growth rate.
-- **Weekly retraining** every Sunday at 09:00 Sri Lanka time. Each model is first
+- **Weekly retraining** every Saturday at 12:00 Sri Lanka time. Each model is first
   scored on recent data it never saw against two baselines (*same as today* and
   *usual for the month*), then refit on all data. Results go to
   [`FORECASTS.md`](FORECASTS.md) and [`models/metrics.json`](models/metrics.json).
