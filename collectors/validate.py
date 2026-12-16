@@ -81,7 +81,7 @@ RULES = {
         key=["year", "month"], fresh=("as_of", 21, "weekly reports"),
         ranges={"month": R(1, 12), "arrivals": R(0, 1000000)}),
     "forecasts_weather.csv": dict(
-        key=["target_date", "city", "horizon_days"], fresh=("based_on_date", 3, "daily"),
+        key=["target_date", "city", "horizon_days"], fresh=("based_on_date", 10, "weekly"),
         ranges={"horizon_days": R(1, 7), "temp_max_c": R(5, 45), "temp_min_c": R(0, 40),
                 "precipitation_mm": R(0, 700)}),
     "forecasts_dengue.csv": dict(
