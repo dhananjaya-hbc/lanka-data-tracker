@@ -23,7 +23,7 @@ DATA_DIR = os.path.join(REPO_ROOT, "data")
 
 # Daily collectors re-request this many past days and add any that are
 # missing, so dropped or delayed workflow runs never leave gaps.
-LOOKBACK_DAYS = 7
+LOOKBACK_DAYS = 14
 
 USER_AGENT = "lanka-data-tracker/1.0 (+https://github.com/dhananjaya-hbc/lanka-data-tracker)"
 
@@ -196,35 +196,58 @@ def upsert_rows(filename, fieldnames, rows, key_fields):
     return added, updated
 
 
-def collect_current(label, filename, base_url, points, variables, location_field="city"):
-    """Snapshot an Open-Meteo `current=` endpoint for named points and append
-    one row per (time, location) to data/<filename>.
+SNAPSHOT_HOURS = (3, 9, 15, 21)  # Sri Lanka time
+
+
+def collect_snapshots(label, filename, base_url, points, variables, location_field="city"):
+    """Collect the 6-hourly readings (SNAPSHOT_HOURS) of the past LOOKBACK_DAYS
+    days from an Open-Meteo `hourly=` endpoint and append those newer than the
+    last one stored for each location to data/<filename>.
 
     points:    {name: (lat, lon)}
     variables: {open-meteo variable: CSV column}
     Returns a process exit code (0 ok, 1 failed)."""
     fieldnames = ["time", location_field, "latitude", "longitude", *variables.values()]
-    log(f"{label}: snapshotting {len(points)} locations")
+    log(f"{label}: collecting up to {LOOKBACK_DAYS} days for {len(points)} locations")
     try:
         responses = fetch_open_meteo(
             base_url, list(points.values()),
-            current=",".join(variables), timezone="Asia/Colombo",
+            hourly=",".join(variables), timezone="Asia/Colombo",
+            past_days=LOOKBACK_DAYS, forecast_days=1,
         )
     except Exception as e:
         log(f"{label}: FAILED: {e}")
         return 1
 
+    latest = {}
+    path = os.path.join(DATA_DIR, filename)
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                name = r[location_field]
+                latest[name] = max(latest.get(name, ""), r["time"])
+
+    now = datetime.now(SL_TZ).strftime("%Y-%m-%dT%H:%M")
     rows, empty = [], []
     for (name, (lat, lon)), resp in zip(points.items(), responses):
-        cur = resp.get("current", {})
-        values = {col: cur.get(var) for var, col in variables.items()}
-        if not cur.get("time") or all(v is None for v in values.values()):
+        hourly = resp.get("hourly", {})
+        found = False
+        for i, time_ in enumerate(hourly.get("time", [])):
+            if int(time_[11:13]) not in SNAPSHOT_HOURS or time_ > now:
+                continue
+            values = {col: hourly[var][i] for var, col in variables.items()}
+            if all(v is None for v in values.values()):
+                continue
+            found = True
+            if time_ <= latest.get(name, ""):
+                continue
+            row = {"time": time_, location_field: name, "latitude": lat, "longitude": lon}
+            row.update({col: "" if v is None else v for col, v in values.items()})
+            rows.append(row)
+        if not found:
             empty.append(name)
-            continue
-        row = {"time": cur["time"], location_field: name, "latitude": lat, "longitude": lon}
-        row.update({col: "" if v is None else v for col, v in values.items()})
-        rows.append(row)
 
+    rows.sort(key=lambda r: r["time"])
     written = append_rows(filename, fieldnames, rows, ["time", location_field])
     log(f"{label}: {written} new row(s) written, {len(rows) - written} duplicate(s) skipped")
     if empty:
