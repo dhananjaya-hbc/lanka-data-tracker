@@ -1,12 +1,12 @@
-"""Snapshot current sea conditions off the Sri Lankan coast from the
+"""Collect 6-hourly sea conditions off the Sri Lankan coast from the
 Open-Meteo Marine API.
 
-Runs every 6 hours. Writes to data/marine.csv, one row per (time, location).
+Keeps one reading every 6 hours. Writes to data/marine.csv, one row per (time, location).
 """
 
 import sys
 
-from common import collect_current
+from common import collect_snapshots
 
 # Offshore points (a little out to sea so they fall on ocean grid cells).
 LOCATIONS = {
@@ -28,7 +28,7 @@ VARIABLES = {
 }
 
 if __name__ == "__main__":
-    sys.exit(collect_current(
+    sys.exit(collect_snapshots(
         "Marine", "marine.csv",
         "https://marine-api.open-meteo.com/v1/marine", LOCATIONS, VARIABLES,
         location_field="location",
