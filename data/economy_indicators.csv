@@ -31,9 +31,9 @@ year,indicator_id,indicator,value
 2019,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),-2.07126631647204
 2020,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),-1.40761495020571
 2021,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),-3.70866603299244
-2022,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),-1.95359411068217
-2023,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.71159541534781
-2024,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.21195613729145
+2022,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),-1.95359411068404
+2023,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.71159541534649
+2024,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.21195613729335
 1990,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",400775817.9
 1991,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",442093994.1
 1992,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",547805053.7
@@ -167,10 +167,10 @@ year,indicator_id,indicator,value
 2019,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),21.8235309246323
 2020,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),15.4576399170356
 2021,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),16.9214215897796
-2022,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),21.5595624612904
-2023,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),20.5995283672112
-2024,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),19.7559774138192
-2025,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),18.9673796128721
+2022,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),21.5595624614909
+2023,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),20.5995283671433
+2024,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),19.7559774138244
+2025,NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),18.9673796128412
 1990,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),38.0631106580812
 1991,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),38.8548254978582
 1992,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),41.03338247708
@@ -198,10 +198,10 @@ year,indicator_id,indicator,value
 2019,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),27.6019929606444
 2020,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),21.6314789397836
 2021,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),24.3074247397182
-2022,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),25.1230455566456
-2023,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.7481397523022
-2024,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.3636324192921
-2025,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.8416230396327
+2022,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),25.1230455566446
+2023,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.7481397521818
+2024,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.3636324194052
+2025,NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),22.8416230397219
 1990,NY.GDP.MKTP.CD,GDP (current US$),8032551173.24014
 1991,NY.GDP.MKTP.CD,GDP (current US$),9000362581.58086
 1992,NY.GDP.MKTP.CD,GDP (current US$),9703011635.86585
@@ -234,12 +234,12 @@ year,indicator_id,indicator,value
 2019,NY.GDP.MKTP.CD,GDP (current US$),88998706177.9986
 2020,NY.GDP.MKTP.CD,GDP (current US$),84335574372.2997
 2021,NY.GDP.MKTP.CD,GDP (current US$),88556699052.2008
-2022,NY.GDP.MKTP.CD,GDP (current US$),74143020303.663
-2023,NY.GDP.MKTP.CD,GDP (current US$),84080307355.5983
-2024,NY.GDP.MKTP.CD,GDP (current US$),99616111265.7633
-2025,NY.GDP.MKTP.CD,GDP (current US$),108825231671.196
-1990,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),6.39999531084838
-1991,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.59998724404535
+2022,NY.GDP.MKTP.CD,GDP (current US$),74143020303.5922
+2023,NY.GDP.MKTP.CD,GDP (current US$),84080307355.6633
+2024,NY.GDP.MKTP.CD,GDP (current US$),99616111265.6074
+2025,NY.GDP.MKTP.CD,GDP (current US$),108825231840.617
+1990,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),6.39999530917754
+1991,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.59998724485864
 1992,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.39999125181939
 1993,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),6.90006325149474
 1994,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),5.59991872510166
@@ -270,10 +270,10 @@ year,indicator_id,indicator,value
 2019,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-0.220483886824823
 2020,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-4.62451503712715
 2021,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.2074764950026
-2022,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-7.34919311146656
-2023,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-2.0289296690344
-2024,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.99241614398109
-2025,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.9534339114043
+2022,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-7.34919311137971
+2023,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),-2.02892966875291
+2024,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.9924161433166
+2025,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),4.95343391159982
 1990,NY.GDP.PCAP.CD,GDP per capita (current US$),491.213686238493
 1991,NY.GDP.PCAP.CD,GDP per capita (current US$),546.292515570886
 1992,NY.GDP.PCAP.CD,GDP per capita (current US$),579.655117618283
@@ -306,10 +306,10 @@ year,indicator_id,indicator,value
 2019,NY.GDP.PCAP.CD,GDP per capita (current US$),4081.94772178134
 2020,NY.GDP.PCAP.CD,GDP per capita (current US$),3847.60136741182
 2021,NY.GDP.PCAP.CD,GDP per capita (current US$),3996.96240531688
-2022,NY.GDP.PCAP.CD,GDP per capita (current US$),3342.63650438046
-2023,NY.GDP.PCAP.CD,GDP per capita (current US$),3815.41531767474
-2024,NY.GDP.PCAP.CD,GDP per capita (current US$),4545.36006870612
-2025,NY.GDP.PCAP.CD,GDP per capita (current US$),5002.07904353724
+2022,NY.GDP.PCAP.CD,GDP per capita (current US$),3342.63650437727
+2023,NY.GDP.PCAP.CD,GDP per capita (current US$),3815.41531767769
+2024,NY.GDP.PCAP.CD,GDP per capita (current US$),4545.360068699
+2025,NY.GDP.PCAP.CD,GDP per capita (current US$),5002.07905132456
 1990,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",40.0629166666666
 1991,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",41.3715
 1992,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",43.829625
@@ -441,7 +441,7 @@ year,indicator_id,indicator,value
 2018,ST.INT.ARVL,"International tourism, number of arrivals",2521000
 2019,ST.INT.ARVL,"International tourism, number of arrivals",2027000
 2020,ST.INT.ARVL,"International tourism, number of arrivals",540000
-2025,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.57989637194729
+2025,BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),1.57989636948768
 2025,BX.TRF.PWKR.CD.DT,"Personal remittances, received (current US$)",8305632652.79452
 2024,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",302.116066666666
 2025,PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",300.851958333333
