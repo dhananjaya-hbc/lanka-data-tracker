@@ -1,73 +1,73 @@
 {
-  "trained_at": "2026-12-19T18:10+0530",
+  "trained_at": "2026-12-26T19:07+0530",
   "weather": [
     {
       "target": "temp_max_c",
       "horizon_days": 1,
       "test_rows": 9464,
-      "model_mae": 0.8280178476201119,
-      "persistence_mae": 0.9146661031276417,
-      "climatology_mae": 1.3610361790760985,
-      "skill_vs_best_baseline": 0.09473211613641497
+      "model_mae": 0.8277451793572811,
+      "persistence_mae": 0.9174133558748943,
+      "climatology_mae": 1.3641985512007873,
+      "skill_vs_best_baseline": 0.09774021267883204
     },
     {
       "target": "temp_max_c",
       "horizon_days": 2,
       "test_rows": 9438,
-      "model_mae": 0.9691724256043592,
-      "persistence_mae": 1.101186692095783,
-      "climatology_mae": 1.3633789968038346,
-      "skill_vs_best_baseline": 0.11988363775099165
+      "model_mae": 0.9711965553002163,
+      "persistence_mae": 1.1023310023310025,
+      "climatology_mae": 1.3662077032465714,
+      "skill_vs_best_baseline": 0.11896104414507769
     },
     {
       "target": "temp_min_c",
       "horizon_days": 1,
       "test_rows": 9464,
-      "model_mae": 0.5412847802677445,
-      "persistence_mae": 0.5982882502113273,
-      "climatology_mae": 0.8505273915106353,
-      "skill_vs_best_baseline": 0.0952776022652091
+      "model_mae": 0.5377812176636781,
+      "persistence_mae": 0.5955515638207945,
+      "climatology_mae": 0.8598000047355606,
+      "skill_vs_best_baseline": 0.09700309707271604
     },
     {
       "target": "temp_min_c",
       "horizon_days": 2,
       "test_rows": 9438,
-      "model_mae": 0.6457616161399016,
-      "persistence_mae": 0.750254291163382,
-      "climatology_mae": 0.8507818952901393,
-      "skill_vs_best_baseline": 0.13927634437311764
+      "model_mae": 0.6443378241933928,
+      "persistence_mae": 0.7464823055732147,
+      "climatology_mae": 0.860697946133673,
+      "skill_vs_best_baseline": 0.13683443079255098
     },
     {
       "target": "precipitation_mm",
       "horizon_days": 1,
       "test_rows": 9464,
-      "model_mae": 4.396436912889232,
-      "persistence_mae": 4.874334319526627,
-      "climatology_mae": 5.301494553874413,
-      "skill_vs_best_baseline": 0.09804362510034104
+      "model_mae": 4.445861909284641,
+      "persistence_mae": 4.929522400676247,
+      "climatology_mae": 5.314719956997549,
+      "skill_vs_best_baseline": 0.09811508135661495
     },
     {
       "target": "precipitation_mm",
       "horizon_days": 2,
       "test_rows": 9438,
-      "model_mae": 5.0010349838590775,
-      "persistence_mae": 6.019802924348379,
-      "climatology_mae": 5.302419179905805,
-      "skill_vs_best_baseline": 0.05683899854407248
+      "model_mae": 5.06230508268579,
+      "persistence_mae": 6.111051070141979,
+      "climatology_mae": 5.315191608913126,
+      "skill_vs_best_baseline": 0.04757806394096242
     }
   ],
   "weather_data": {
-    "rows": 66144,
+    "rows": 66326,
     "from": "2020-01-01",
-    "to": "2026-12-18",
-    "test_from": "2025-12-19"
+    "to": "2026-12-25",
+    "test_from": "2025-12-26"
   },
   "dengue": {
     "target": "cases_next_week",
     "test_rows": 156,
-    "model_mae": 17.469884913118445,
+    "model_mae": 17.46988491311844,
     "persistence_mae": 14.185897435897436,
-    "skill_vs_best_baseline": -0.23149663192339687,
+    "skill_vs_best_baseline": -0.23149663192339665,
     "published_method": "persistence"
   },
   "dengue_data": {
@@ -86,38 +86,38 @@
     {
       "target": "temp_max_c",
       "horizon_days": 1,
-      "forecasts": 752,
-      "mae": 0.8921542553191489
+      "forecasts": 701,
+      "mae": 0.9055634807417974
     },
     {
       "target": "temp_min_c",
       "horizon_days": 1,
-      "forecasts": 752,
-      "mae": 0.5204787234042553
+      "forecasts": 701,
+      "mae": 0.49229671897289584
     },
     {
       "target": "precipitation_mm",
       "horizon_days": 1,
-      "forecasts": 752,
-      "mae": 7.281914893617022
+      "forecasts": 701,
+      "mae": 7.631669044222538
     },
     {
       "target": "temp_max_c",
       "horizon_days": 2,
-      "forecasts": 778,
-      "mae": 1.1172236503856041
+      "forecasts": 727,
+      "mae": 1.107977991746905
     },
     {
       "target": "temp_min_c",
       "horizon_days": 2,
-      "forecasts": 778,
-      "mae": 0.6160668380462725
+      "forecasts": 727,
+      "mae": 0.5927097661623109
     },
     {
       "target": "precipitation_mm",
       "horizon_days": 2,
-      "forecasts": 778,
-      "mae": 9.558740359897172
+      "forecasts": 727,
+      "mae": 9.722008253094911
     }
   ]
 }
