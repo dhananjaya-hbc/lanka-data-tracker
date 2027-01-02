@@ -14,21 +14,21 @@ Nobody has to do anything by hand.
 whether it is up to date.
 
 <!-- weekly-summary:start -->
-## This week in Sri Lanka (Sat 19 Dec – Fri 25 Dec)
+## This week in Sri Lanka (Sat 26 Dec – Fri 1 Jan)
 
-*Generated 2026-12-26 from the datasets below. Explore it all on the [dashboard](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app).*
+*Generated 2027-01-02 from the datasets below. Explore it all on the [dashboard](https://lanka-data-tracker-qmeq7gejtnaw6nyhu5jnoz.streamlit.app).*
 
 | | |
 |---|---|
-| 🌡️ Hottest | **Colombo**, 32.3 °C on Wed 23 Dec |
-| 🌙 Coolest night | **Nuwara Eliya**, 11.7 °C on Wed 23 Dec |
-| 🌧️ Wettest | **Badulla**, 137 mm over the week (driest: Mullaitivu, 3 mm) |
-| 🌫️ Air quality | Worst **Jaffna** (average US AQI 95), cleanest Nuwara Eliya (50) |
-| 🏞️ Rivers | Highest relative flow: **Walawe Ganga** at 241 m³/s on Thu 24 Dec (6.7× its usual level) |
+| 🌡️ Hottest | **Colombo**, 33.6 °C on Thu 31 Dec |
+| 🌙 Coolest night | **Nuwara Eliya**, 11.8 °C on Fri 1 Jan |
+| 🌧️ Wettest | **Badulla**, 126 mm over the week (driest: Kandy, 12 mm) |
+| 🌫️ Air quality | Worst **Kalutara** (average US AQI 78), cleanest Wellawaya (32) |
+| 🏞️ Rivers | Highest relative flow: **Walawe Ganga** at 207 m³/s on Sat 26 Dec (5.7× its usual level) |
 | 🦟 Dengue | **2,364 cases** in week 47 (latest report), +25% on the week before; most in Colombo (578) |
 | ✈️ Tourism | **220,539** visitors in November 2026 (+4% on November 2025); 218,178 so far in December (to Wed 23 Dec) |
-| 💱 Rupee | **Rs 333.18** per US$ on Sat 19 Dec (+0.10% in a week) |
-| 📈 ASPI | **20,791** on Thu 24 Dec, -0.9% in a week |
+| 💱 Rupee | **Rs 333.24** per US$ on Sat 26 Dec (+0.02% in a week) |
+| 📈 ASPI | **20,777** on Thu 31 Dec, -0.1% in a week |
 | 🏦 Central Bank | Policy rate **9.00%**, inflation 9.4% (CCPI) |
 | ⛽ Petrol 92 | Rs 414/L, unchanged since Thu 1 Oct |
 | 🔮 Forecasts | Next-day max temperature off by **0.9 °C** on average over the last 30 days ([accuracy](FORECASTS.md)) |
